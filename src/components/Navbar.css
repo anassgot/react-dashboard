@@ -1,0 +1,31 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .user {
+    font-weight: bold;
+  }
+  
+  .logout {
+    padding: 5px 10px;
+    border: none;
+    background-color: crimson;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .logout:hover {
+    opacity: 0.8;
+  }
